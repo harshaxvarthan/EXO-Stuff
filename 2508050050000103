@@ -1,0 +1,24 @@
+PS C:\WINDOWS\system32> Get-ServicePrincipal -Verbose
+VERBOSE: Computed version info: 3.7.2
+VERBOSE: POST with -1-byte payload
+VERBOSE: Query 1 failed.
+VERBOSE: Getting message from error object
+Write-ErrorMessage : |Microsoft.Exchange.Hygiene.Data.ADObjectIsInvalidException|Found invalid ADObject: Type = ADUser, TenantGuid = 7f0b44d2-04f8-4672-bf5d-4676796468a3.
+At C:\Users\RANDHASU\AppData\Local\Temp\tmpEXO_o4yzijab.4qo\tmpEXO_o4yzijab.4qo.psm1:1189 char:13
++             Write-ErrorMessage $ErrorObject
++             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:) [Get-ServicePrincipal], ADObjectIsInvalidException
+    + FullyQualifiedErrorId : [RequestId=0434c2a2-1643-f988-bd25-9c0d93d87a27,TimeStamp=Fri, 08 Aug 2025 09:27:54 GMT],Write-ErrorMessage
+
+
+
+==========================================================================================================================================================================================================================================================================
+
+ 
+PS C:\WINDOWS\system32> Get-ServicePrincipal -Debug
+Write-ErrorMessage : |Microsoft.Exchange.Hygiene.Data.ADObjectIsInvalidException|Found invalid ADObject: Type = ADUser, TenantGuid = 7f0b44d2-04f8-4672-bf5d-4676796468a3.
+At C:\Users\RANDHASU\AppData\Local\Temp\tmpEXO_o4yzijab.4qo\tmpEXO_o4yzijab.4qo.psm1:1189 char:13
++             Write-ErrorMessage $ErrorObject
++             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:) [Get-ServicePrincipal], ADObjectIsInvalidException
+    + FullyQualifiedErrorId : [RequestId=2625387f-29d0-ab24-a5b7-e86fbd2a6b92,TimeStamp=Fri, 08 Aug 2025 09:28:05 GMT],Write-ErrorMessage
